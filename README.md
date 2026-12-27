@@ -40,3 +40,9 @@ Diseño **oscuro y energético** con lima eléctrico y cian: hero con resplandor
 - 👤 [Perfil de GitHub](https://github.com/WilmerPrada)
 
 > Todos los proyectos son ficticios y originales, creados como práctica y escaparate de diseño.
+
+---
+
+## © Derechos de autor
+
+© 2026 Wilmer Prada. Todos los derechos reservados.
