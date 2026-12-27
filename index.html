@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diseños Web — Wilmer Prada</title>
+<meta name="description" content="Escaparate de diseños web profesionales de Wilmer Prada, desarrollador web y full stack en Madrid.">
+<style>
+  :root{--bg:#0e1220;--card:#171d33;--text:#eef1ff;--muted:#aab3d6;--accent:#f2b544}
+  *{box-sizing:border-box;margin:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(900px 500px at 80% -10%,#2a3565,transparent),var(--bg);color:var(--text);line-height:1.6}
+  header{max-width:1100px;margin:0 auto;padding:4rem 1.25rem 2rem;text-align:center}
+  .eyebrow{letter-spacing:.25em;text-transform:uppercase;color:var(--accent);font-size:.8rem;font-weight:700}
+  h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.1;margin:.5rem 0}
+  header p{color:var(--muted);max-width:640px;margin:0 auto}
+  main{max-width:1100px;margin:0 auto;padding:1rem 1.25rem 4rem}
+  h2{margin:2.5rem 0 1rem;font-size:1.5rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.25rem}
+  .card{background:var(--card);border:1px solid #ffffff1a;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+  .card:hover{transform:translateY(-6px);box-shadow:0 18px 40px #0008}
+  .thumb{height:150px;display:flex;align-items:flex-end;padding:1rem;font-weight:800;font-size:1.3rem;color:#fff;text-shadow:0 2px 10px #0009}
+  .brasa{background:linear-gradient(135deg,#17301f,#2e5b3a 55%,#c96f3b)}
+  .horizonte{background:linear-gradient(135deg,#0b2545,#1766a6 60%,#5aa9d6)}
+  .barberia{background:linear-gradient(135deg,#231a02,#5a4308 55%,#d9a441)}
+  .noche{background:radial-gradient(300px 140px at 80% 0,#ffd98a55,transparent),linear-gradient(135deg,#050914,#14224d 60%,#f2b544)}
+  .pulso{background:radial-gradient(300px 140px at 85% 0,#22d3ee66,transparent),linear-gradient(135deg,#0b0f14,#151e2b 55%,#c8f542)}
+  .body{padding:1.1rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+  .tag{align-self:flex-start;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:#ffffff14;border:1px solid #ffffff26;padding:.2rem .6rem;border-radius:999px;color:var(--accent)}
+  .body p{color:var(--muted);flex:1}
+  a.btn{display:inline-block;background:var(--accent);color:#1a1402;font-weight:700;text-decoration:none;padding:.6rem 1.1rem;border-radius:999px}
+  a.btn:hover,a.btn:focus-visible{filter:brightness(1.1)}
+  footer{text-align:center;color:var(--muted);padding:2rem 1rem 3rem}
+  footer a{color:var(--accent)}
+  @media (prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <p class="eyebrow">Escaparate de diseño</p>
+  <h1>Diseños Web</h1>
+  <p><strong>Wilmer Prada</strong> · Desarrollador web · WordPress · Frontend y full stack · Madrid, España.<br>
+  Sitios completos y profesionales, cada uno con su identidad y paleta. Todo el impacto visual está hecho con CSS, sin imágenes externas.</p>
+</header>
+<main>
+  <h2>🐍 Con Python</h2>
+  <div class="grid">
+    <article class="card">
+      <div class="thumb brasa">🍽️ Brasa Verde</div>
+      <div class="body"><span class="tag">Python · Flask</span>
+        <p>Restaurante ficticio en verde bosque, crema y terracota. Carta con filtros y reserva funcional con confirmación.</p>
+        <a class="btn" href="https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-27-2-restaurante-brasa-verde">Ver proyecto</a></div>
+    </article>
+    <article class="card">
+      <div class="thumb horizonte">🏠 Horizonte</div>
+      <div class="body"><span class="tag">Python · FastAPI</span>
+        <p>Inmobiliaria en azul marino y celeste. Catálogo de viviendas con filtros, ficha de detalle y calculadora de hipoteca.</p>
+        <a class="btn" href="https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-27-3-inmobiliaria-horizonte">Ver proyecto</a></div>
+    </article>
+  </div>
+  <h2>🌐 Con HTML, CSS y JavaScript</h2>
+  <div class="grid">
+    <article class="card">
+      <div class="thumb barberia">✂️ Barbería Central</div>
+      <div class="body"><span class="tag">HTML · CSS · JS</span>
+        <p>Barbería clásica con servicios, precios, equipo y formulario de reserva con validación.</p>
+        <a class="btn" href="https://github.com/WilmerPrada/proyectos-web/tree/main/2026-12-26-reservas-barberia">Ver proyecto</a></div>
+    </article>
+    <article class="card">
+      <div class="thumb noche">🌌 Noche Clara</div>
+      <div class="body"><span class="tag">HTML · CSS · JS</span>
+        <p>Club de astronomía nocturno en azul oscuro y ámbar, con estrellas animadas en canvas y galería CSS con modal.</p>
+        <a class="btn" href="https://github.com/WilmerPrada/proyectos-web/tree/main/2026-12-27-club-astronomia-noche-clara">Ver proyecto</a></div>
+    </article>
+    <article class="card">
+      <div class="thumb pulso">💪 Gimnasio Pulso</div>
+      <div class="body"><span class="tag">HTML · CSS · JS</span>
+        <p>Gimnasio oscuro y energético con lima eléctrico y cian: clases con filtro, precios y calculadora de IMC.</p>
+        <a class="btn" href="https://github.com/WilmerPrada/proyectos-web/tree/main/2026-12-27-4-gimnasio-pulso">Ver proyecto</a></div>
+    </article>
+  </div>
+</main>
+<footer>
+  <a href="https://github.com/WilmerPrada/proyectos-python">proyectos-python</a> ·
+  <a href="https://github.com/WilmerPrada/proyectos-web">proyectos-web</a> ·
+  <a href="https://github.com/WilmerPrada/proyectos-web-diarios">proyectos-web-diarios</a> ·
+  <a href="https://github.com/WilmerPrada">Perfil de GitHub</a>
+  <p>Todos los proyectos son ficticios y originales, creados como práctica y escaparate de diseño.</p>
+</footer>
+</body>
+</html>
