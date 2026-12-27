@@ -1,8 +1,8 @@
 # 🎨 Diseños Web — Wilmer Prada
 
-**Desarrollador web · WordPress · Frontend y full stack · Madrid, España**
+**Desarrollador Python · Backend y full stack · Madrid, España**
 
-Escaparate visual de mis diseños web: sitios completos, profesionales y responsive, cada uno con su propia identidad, paleta y acabado. Sin imágenes externas: todo el impacto visual se construye con CSS (degradados, sombras, composición y animaciones). Abre [`index.html`](index.html) para ver la galería de tarjetas, o entra en cada proyecto desde los enlaces.
+Escaparate visual de mi trabajo, centrado en **Python**: plataformas y aplicaciones con Flask, FastAPI y bases de datos, presentadas con diseño profesional y responsive, cada una con su propia identidad, paleta y acabado. Abre [`index.html`](index.html) para ver la galería de tarjetas, o entra en cada proyecto desde los enlaces.
 
 ---
 
