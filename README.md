@@ -1,48 +1,54 @@
-# 🎨 Diseños Web — Wilmer Prada
+[🌐 Traducir al español](https://translate.google.com/translate?sl=en&tl=es&u=https://github.com/WilmerPrada/disenos-web/blob/main/README.md)
 
-**Desarrollador Python · Backend y full stack · Madrid, España**
+# 🎨 Web Designs — Wilmer Prada
 
-Escaparate visual de mi trabajo, centrado en **Python**: plataformas y aplicaciones con Flask, FastAPI y bases de datos, presentadas con diseño profesional y responsive, cada una con su propia identidad, paleta y acabado. Abre [`index.html`](index.html) para ver la galería de tarjetas, o entra en cada proyecto desde los enlaces.
+**Python Developer · Backend & Full Stack · Madrid, Spain**
+
+A visual showcase of my work, centred on **Python**: platforms and applications with Flask, FastAPI and databases, presented with professional, responsive design, each with its own identity, palette and finish. Open [`index.html`](index.html) to see the card gallery, or enter each project from the links. New designs are published in English with an ES/EN button to translate each page into Spanish.
 
 ---
 
-## 🐍 Con Python
+## 🐍 With Python
+
+### 🌅 Aurora Language Academy — Flask
+**Violet, coral, amber and cream** palette with a sunrise feel. Hero with speech-bubble cards, animated counters, course catalogue with language filter, course detail pages and an enrollment form with confirmation code, plus an ES/EN translator button.
+👉 [View project](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-28-1-aurora-language-academy)
 
 ### 🍽️ Restaurante Brasa Verde — Flask
-Paleta cálida **verde bosque, crema y terracota**, con dorado como acento. Portada con degradado verde, plato firma ilustrado en CSS, carta con filtros y reserva funcional con confirmación.
-👉 [Ver proyecto](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-27-2-restaurante-brasa-verde)
+Warm **forest green, cream and terracotta** palette with gold as an accent. Hero with a green gradient, a signature dish illustrated in CSS, menu with filters and a working reservation with confirmation.
+👉 [View project](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-27-2-restaurante-brasa-verde)
 
 ### 🏠 Inmobiliaria Horizonte — FastAPI
-Paleta **azul marino y celeste** que transmite confianza. Hero con skyline de edificios en CSS, buscador visual, catálogo de viviendas con filtros y calculadora de hipoteca.
-👉 [Ver proyecto](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-27-3-inmobiliaria-horizonte)
+**Navy and sky-blue** palette that conveys trust. Hero with a CSS building skyline, visual search, home catalogue with filters and a mortgage calculator.
+👉 [View project](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-27-3-inmobiliaria-horizonte)
 
-## 🌐 Con HTML, CSS y JavaScript
+## 🌐 With HTML, CSS and JavaScript
 
 ### ✂️ Barbería Central
-Diseño clásico y directo para una barbería: servicios con precios, equipo y formulario de reserva con validación.
-👉 [Ver proyecto](https://github.com/WilmerPrada/proyectos-web/tree/main/2026-12-26-reservas-barberia)
+Classic, direct barbershop design: services with prices, team and a reservation form with validation.
+👉 [View project](https://github.com/WilmerPrada/proyectos-web/tree/main/2026-12-26-reservas-barberia)
 
-### 🌌 Noche Clara — Club de astronomía
-Diseño **nocturno azul oscuro y ámbar**: campo de estrellas animado en canvas, luna en CSS, galería de escenas del cielo dibujadas con CSS y ventana modal.
-👉 [Ver proyecto](https://github.com/WilmerPrada/proyectos-web/tree/main/2026-12-27-club-astronomia-noche-clara)
+### 🌌 Noche Clara — Astronomy club
+**Dark-blue and amber night** design: animated canvas star field, CSS moon, gallery of CSS-drawn sky scenes and a modal window.
+👉 [View project](https://github.com/WilmerPrada/proyectos-web/tree/main/2026-12-27-club-astronomia-noche-clara)
 
 ### 💪 Gimnasio Pulso
-Diseño **oscuro y energético** con lima eléctrico y cian: hero con resplandores, contadores animados, clases con filtro, precios y calculadora de IMC.
-👉 [Ver proyecto](https://github.com/WilmerPrada/proyectos-web/tree/main/2026-12-27-4-gimnasio-pulso)
+**Dark, energetic** design with electric lime and cyan: glowing hero, animated counters, classes with filter, prices and a BMI calculator.
+👉 [View project](https://github.com/WilmerPrada/proyectos-web/tree/main/2026-12-27-4-gimnasio-pulso)
 
 ---
 
-## 🧭 Repositorios
+## 🧭 Repositories
 
-- 🐍 [proyectos-python](https://github.com/WilmerPrada/proyectos-python) — código de los proyectos con Python
-- 🌐 [proyectos-web](https://github.com/WilmerPrada/proyectos-web) — código de los sitios HTML/CSS/JS
-- 📅 [proyectos-web-diarios](https://github.com/WilmerPrada/proyectos-web-diarios) — histórico de proyectos diarios
-- 👤 [Perfil de GitHub](https://github.com/WilmerPrada)
+- 🐍 [proyectos-python](https://github.com/WilmerPrada/proyectos-python) — code for the Python projects
+- 🌐 [proyectos-web](https://github.com/WilmerPrada/proyectos-web) — code for the HTML/CSS/JS sites
+- 📅 [proyectos-web-diarios](https://github.com/WilmerPrada/proyectos-web-diarios) — daily project archive
+- 👤 [GitHub profile](https://github.com/WilmerPrada)
 
-> Todos los proyectos son ficticios y originales, creados como práctica y escaparate de diseño.
+> All projects are fictional and original, created as practice and as a design showcase.
 
 ---
 
-## © Derechos de autor
+## © Copyright
 
-© 2026 Wilmer Prada. Todos los derechos reservados.
+© 2026 Wilmer Prada. All rights reserved.
