@@ -10,6 +10,10 @@ A visual showcase of my work, centred on **Python**: platforms and applications 
 
 ## 🐍 With Python
 
+### 🦷 Northlight Dental Studio — Flask
+Calm **deep teal, mint, warm sand and coral** palette. Hero with CSS artwork and floating badges, animated counters, treatment catalogue with category filter, detail pages and an appointment form with confirmation code, plus an ES/EN translator button.
+👉 [View project](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-28-2-northlight-dental-studio)
+
 ### 🌅 Aurora Language Academy — Flask
 **Violet, coral, amber and cream** palette with a sunrise feel. Hero with speech-bubble cards, animated counters, course catalogue with language filter, course detail pages and an enrollment form with confirmation code, plus an ES/EN translator button.
 👉 [View project](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-28-1-aurora-language-academy)
