@@ -32,6 +32,10 @@ Warm **forest green, cream and terracotta** palette with gold as an accent. Hero
 
 ## 🌐 With HTML, CSS and JavaScript
 
+### 🌊 Casa Solana — Boutique Coastal Hotel
+**Deep sea ink, warm sand, terracotta and olive** palette. CSS sea-scene hero with sun, sailboat and animated waves, animated counters, six rooms with category filters, experiences, dining menu, an instant booking price calculator with extras, a testimonial slider and an ES/EN translator button.
+👉 [View project](https://github.com/WilmerPrada/proyectos-web/tree/main/2026-12-28-4-casa-solana-hotel)
+
 ### ✂️ Barbería Central
 Classic, direct barbershop design: services with prices, team and a reservation form with validation.
 👉 [View project](https://github.com/WilmerPrada/proyectos-web/tree/main/2026-12-26-reservas-barberia)
