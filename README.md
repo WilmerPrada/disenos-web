@@ -10,6 +10,10 @@ A visual showcase of my work, centred on **Python**: platforms and applications 
 
 ## 🐍 With Python
 
+### 📚 Chapter & Ember Bookshop — Flask
+Warm **burgundy, parchment and brass** palette with a literary serif feel. Hero with a CSS bookshelf, animated counters, catalogue of 9 fictional books with CSS-drawn covers, genre filter and search, book detail pages and a click-and-collect reservation form with confirmation code, plus an ES/EN translator button.
+👉 [View project](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-28-3-chapter-and-ember-bookshop)
+
 ### 🦷 Northlight Dental Studio — Flask
 Calm **deep teal, mint, warm sand and coral** palette. Hero with CSS artwork and floating badges, animated counters, treatment catalogue with category filter, detail pages and an appointment form with confirmation code, plus an ES/EN translator button.
 👉 [View project](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-28-2-northlight-dental-studio)
