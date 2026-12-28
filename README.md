@@ -10,6 +10,10 @@ A visual showcase of my work, centred on **Python**: platforms and applications 
 
 ## 🐍 With Python
 
+### 📦 StockPilot — Inventory Platform (Flask + SQLite)
+Professional **ink, teal and amber** platform with a real database: dashboard with live figures and low-stock alerts, product CRUD with search and filters, suppliers and stock movements recorded in SQLite (4 related tables), plus an ES/EN translator button.
+👉 [View project](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-28-plataforma-stockpilot-inventory)
+
 ### 📚 Chapter & Ember Bookshop — Flask
 Warm **burgundy, parchment and brass** palette with a literary serif feel. Hero with a CSS bookshelf, animated counters, catalogue of 9 fictional books with CSS-drawn covers, genre filter and search, book detail pages and a click-and-collect reservation form with confirmation code, plus an ES/EN translator button.
 👉 [View project](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-28-3-chapter-and-ember-bookshop)
