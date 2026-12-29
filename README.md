@@ -10,6 +10,12 @@ A visual showcase of my work, centred on **Python**: platforms and applications 
 
 ## 🐍 With Python
 
+### 🏛️ Form & Field Architecture Studio — Flask
+
+**Charcoal slate, limestone, clay and sage** palette with a CSS arch-scene hero and floating badges. Catalogue of 9 fictional buildings with server-side category filter and search, project detail pages with fact sheets, studio team, services table, consultation form with confirmation code and custom 404, plus an ES/EN translator button.
+
+👉 [View project](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-29-2-form-field-architecture-studio)
+
 ### 🚲 PulseTrail Bike Studio — Flask
 
 **Asphalt ink, burnt orange, teal and cream** palette with a CSS-drawn bicycle hero and floating badges. Catalogue of 9 repair, rental and fitting services with category filter and search, service detail pages, a routes gallery, booking with confirmation code, contact and custom 404, plus an ES/EN translator button.
