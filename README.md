@@ -10,6 +10,12 @@ A visual showcase of my work, centred on **Python**: platforms and applications 
 
 ## 🐍 With Python
 
+### ◆ Velora — Animated Fintech Design (Flask)
+
+Original fictional fintech in **ink, violet, coral and mint**: large hero with a CSS-drawn phone, floating cards, reveal-on-scroll animations, animated counters, hover tilt, a currency ticker and converter demo, pricing with a yearly toggle and an English “About this design” page, plus an ES/EN translator button.
+
+👉 [View project](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-29-fintech-animado)
+
 ### 📦 StockPilot — Inventory Platform (Flask + SQLite)
 Professional **ink, teal and amber** platform with a real database: dashboard with live figures and low-stock alerts, product CRUD with search and filters, suppliers and stock movements recorded in SQLite (4 related tables), plus an ES/EN translator button.
 👉 [View project](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-28-plataforma-stockpilot-inventory)
