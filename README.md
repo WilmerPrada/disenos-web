@@ -10,6 +10,12 @@ A visual showcase of my work, centred on **Python**: platforms and applications 
 
 ## 🐍 With Python
 
+### 🐠 Tidepool Marine Aquarium — Flask
+
+**Deep navy, teal, aqua, warm sand and coral** palette with CSS bubble animations and wave dividers. Catalogue of 9 fictional habitats in three zones with server-side filter and search, habitat detail pages with fact sheets, events table, conservation page, timed-entry ticket booking with live price estimate and confirmation code, and custom 404, plus an ES/EN translator button.
+
+👉 [View project](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-29-3-tidepool-marine-aquarium)
+
 ### 🏛️ Form & Field Architecture Studio — Flask
 
 **Charcoal slate, limestone, clay and sage** palette with a CSS arch-scene hero and floating badges. Catalogue of 9 fictional buildings with server-side category filter and search, project detail pages with fact sheets, studio team, services table, consultation form with confirmation code and custom 404, plus an ES/EN translator button.
