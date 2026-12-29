@@ -60,6 +60,11 @@ Warm **forest green, cream and terracotta** palette with gold as an accent. Hero
 
 ## 🌐 With HTML, CSS and JavaScript
 
+### 🌿 Fern & Field — Urban Plant Studio
+**Deep forest, moss, sage, cream and terracotta** palette with a CSS greenhouse arch and swaying potted plants. Nine-plant catalogue with category filters, live search and basket, interactive plant match checker, workshops booking and contact forms with confirmation codes, plus an ES/EN translator button.
+
+👉 [View project](https://github.com/WilmerPrada/proyectos-web/tree/main/2026-12-29-4-fern-and-field-plant-studio) · [▶ Live demo](https://wilmerprada.github.io/proyectos-web/2026-12-29-4-fern-and-field-plant-studio/)
+
 ### 🌊 Casa Solana — Boutique Coastal Hotel
 **Deep sea ink, warm sand, terracotta and olive** palette. CSS sea-scene hero with sun, sailboat and animated waves, animated counters, six rooms with category filters, experiences, dining menu, an instant booking price calculator with extras, a testimonial slider and an ES/EN translator button.
 👉 [View project](https://github.com/WilmerPrada/proyectos-web/tree/main/2026-12-28-4-casa-solana-hotel)
