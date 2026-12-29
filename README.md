@@ -10,6 +10,12 @@ A visual showcase of my work, centred on **Python**: platforms and applications 
 
 ## 🐍 With Python
 
+### 🚲 PulseTrail Bike Studio — Flask
+
+**Asphalt ink, burnt orange, teal and cream** palette with a CSS-drawn bicycle hero and floating badges. Catalogue of 9 repair, rental and fitting services with category filter and search, service detail pages, a routes gallery, booking with confirmation code, contact and custom 404, plus an ES/EN translator button.
+
+👉 [View project](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-29-1-pulsetrail-bike-studio)
+
 ### ◆ Velora — Animated Fintech Design (Flask)
 
 Original fictional fintech in **ink, violet, coral and mint**: large hero with a CSS-drawn phone, floating cards, reveal-on-scroll animations, animated counters, hover tilt, a currency ticker and converter demo, pricing with a yearly toggle and an English “About this design” page, plus an ES/EN translator button.
