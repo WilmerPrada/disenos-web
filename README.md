@@ -10,6 +10,12 @@ A visual showcase of my work, centred on **Python**: platforms and applications 
 
 ## 🐍 With Python
 
+### 🎓 LearnTrack Academy — Courses & Students Platform (Flask + SQLite)
+
+Professional **indigo, violet and amber** platform with a real database: dashboard with live figures, course CRUD with search and filters, student registry with unique-email validation, and enrollments with status filter and automatic waitlisting, stored in SQLite (3 related tables: courses, students, enrollments), plus an ES/EN translator button.
+
+👉 [View project](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-29-plataforma-learntrack-academy)
+
 ### 🐠 Tidepool Marine Aquarium — Flask
 
 **Deep navy, teal, aqua, warm sand and coral** palette with CSS bubble animations and wave dividers. Catalogue of 9 fictional habitats in three zones with server-side filter and search, habitat detail pages with fact sheets, events table, conservation page, timed-entry ticket booking with live price estimate and confirmation code, and custom 404, plus an ES/EN translator button.
